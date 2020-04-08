@@ -2,7 +2,7 @@
 This page lists all of the sound chips supported by VGMCK, along with their respective specifications.
 
 ## Debug chip
-* Command: #EX-DEBUG
+* Command: `#EX-DEBUG`
 * Macro commands: `(any)`
 * Channel groups: `(any)`
 * `c (1)` = Clock rate in Hz. If negative, note periods are used. If zero, the
