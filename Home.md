@@ -7,3 +7,4 @@ This wiki should help get you started with writing MML music for VGMCK.
 * [Creating a template MML file (Top level commands)](https://github.com/chiptunecafe/VGMCK_Arch/wiki/Creating-a-template-MML-file)
 * Creating & using macro envelopes
 * Entering music & compiling to VGM
+* Complete command list
