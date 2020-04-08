@@ -179,7 +179,7 @@ Sample header:
 * Channel groups: `melody (18), rhythm (2)`
 * `H (3579545)` = Clock rate in Hz.
 
-The melody channels use the `@` command to select a built-in instrument (1 to 15), a
+The melody channels can use the `@` command to select a built-in instrument (1 to 15), a
 sustained built-in instrument (17 to 31), or a custom
 instrument (0). Using the `@x` macro defines the custom
 instrument setting if you use `@` and the number, if the `@x` is at least 32.
@@ -214,7 +214,7 @@ modulator, where 0 is the loudest and 63 is the quietest.
 modulator waveforms; 0 for sine wave and 1 for rectify sine wave. F is the
 feedback amount of modulator.
 * `AAAA DDDD` = Attack and decay for modulator.
-* `AAAA DDD`D = Attack and decay for carrier.
+* `AAAA DDDD` = Attack and decay for carrier.
 * `SSSS RRRR` = Sustain and release for modulator. If sustain is zero means
 max volume (no attenuation), higher numbers attenuate sustain level.
 * `SSSS RRRR` = Sustain and release for carrier.
