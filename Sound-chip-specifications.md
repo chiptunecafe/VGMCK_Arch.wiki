@@ -335,8 +335,7 @@ it really is a derived square wave though). A is attenuation override; use
 0 to attenuate this channel by the volume controls and 1 to ignore the
 volume control of this channel.
 
-After that, is the binary value for the algorithm/feedback:
-For two-ops:
+After that, is the binary value for the algorithm/feedback. For two-ops:
 * `---A -FFF` = A is algorithm (0=FM, 1=additive). F is the feedback of the
 first operator.
 
