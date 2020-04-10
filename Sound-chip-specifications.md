@@ -179,13 +179,11 @@ Sample header:
 * Channel groups: `melody (18), rhythm (2)`
 * `H (3579545)` = Clock rate in Hz.
 
-The melody channels can use the `@` command to select a built-in instrument (1 to 15), a
-sustained built-in instrument (17 to 31), or a custom
-instrument (0). Using the `@x` macro defines the custom
-instrument setting if you use `@` and the number, if the `@x` is at least 32.
+The melody channels can use the `@` command to select a built-in instrument (1 to 15) or a
+sustained built-in instrument (17 to 31). `@x32` and above defines a custom patch, and you can use `@0` to use the last defined patch.
 You cannot use multiple custom instruments at the same time.
 
-Instrument settings:
+Instrument settings (`@`):
 * 0 = Repeat last custom instrument setting
 * 1 = Violin
 * 2 = Guitar
